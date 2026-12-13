@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="docs/logo.jpg" alt="STSuite" width="320">
   <h1>STSuite by JURMR</h1>
 
 An all-in-one mod for Stage Tour - your Clone Hero songs in the song list, a longer highway, a Clone Hero style camera, glowing HOPOs, a full keybind remapper, and an in-game menu to set it all up with your guitar.
