@@ -11,7 +11,7 @@ An all-in-one mod for Stage Tour - your Clone Hero songs in Quickplay, Tour Mode
 </div>
 
 > [!NOTE]
-> **STSuite has only been tested with an Xbox-style guitar and a keyboard.** PlayStation, Riffmaster, CRKD and Santroller guitars, drum kits and MIDI kits are supported through the game's own controller layouts, but haven't been tried on real hardware yet.
+> **STSuite is tested with an Xbox-style guitar and a keyboard.** PlayStation, Riffmaster, CRKD and Santroller guitars, drum kits and MIDI kits are supported through the game's own controller layouts, but haven't been tried on real hardware yet.
 
 ---
 
@@ -22,7 +22,7 @@ An all-in-one mod for Stage Tour - your Clone Hero songs in Quickplay, Tour Mode
 | **STSuite Menu** | Press **Select** or **F1** and change every setting with your guitar or keyboard, live, even mid-song |
 | **Custom Songs** | Your Clone Hero songs (`.sng` files and song folders) in Stage Tour's own song list, with covers, previews and lobby music |
 | **Tour Mode** | Custom songs show up in your tour picks, with real note counts on the song cards |
-| **Online** | In an online lobby, the song list shows the custom songs every player has |
+| **Online** | Play custom songs online: the song list shows the ones every player in the lobby has, and everyone loads their own copy |
 | **Custom Drums** | Every custom song with a drum chart plays on drums: pro cymbals, 2x kick, accents and ghosts, fills and drum rolls |
 | **Open Notes** | Open chords played like Clone Hero, thicker open bars, and pink open strums vs. white open hammer-ons |
 | **Note Colors** | Clone Hero color profiles for notes, frets, sustains and star power, a color editor with a live preview, and a one-click import from Clone Hero |
@@ -105,14 +105,12 @@ Custom songs join the tour: they show up in your song picks next to the game's s
 
 ## 🌐 Online
 
-> [!WARNING]
-> **Online hasn't been thoroughly tested at all yet and may cause issues.** If a lobby misbehaves, play the game's own songs online for now, and please report what happened.
+In an online lobby, the song list only shows the custom songs that **every** player in the lobby has, the same way Clone Hero does it. Pick any of them and everyone plays the same chart, each from their own copy.
 
-In an online lobby, the song list only shows the custom songs that **every** player in the lobby has, the same way Clone Hero does it. Pick any of them and everyone plays the same chart.
-
-- Every player needs STSuite. A player without it can't see or play custom songs
+- Every player needs **STSuite 2.1.0** or newer. A player without STSuite can't see or play custom songs
 - Songs are matched by their chart, not their folder or file name, so the same song in different folders still matches
-- STSuite players swap song lists when they join a lobby; the list updates as players come and go
+- STSuite players swap song lists when they join a lobby, and the list updates as players come and go. With a big library this takes a little while (about 25 seconds for 75,000 songs), so wait for the song list to update before picking a song
+- When two players have different charts in folders with the same name, everyone plays the host's chart
 - Libraries scanned with an older STSuite need one **Scan Songs** to be used online (the STSuite menu says so)
 
 ---
@@ -148,7 +146,7 @@ Every guitar action has a **guitar button** and an optional **keyboard key**, so
 - Keys STSuite handles do only what you bound them to: the game's own keyboard controls are taken off them
 - **Reset to Default** puts every binding back
 - Works with Xbox-style guitars, PlayStation / Riffmaster / CRKD / Santroller guitars, PlasticBand drum kits and MIDI drum kits. A drum kit can drive the STSuite menu too, the same way it drives the game's menus
-- **Input Viewer** shows your frets and strum bar in a box under the star meter, styled like the game's own HUD, so you can see every press on stream or in a recording. **Polling Rate** sets how often the game reads your guitar (Game Default, 250, 500 or 1000 Hz)
+- **Input Viewer** shows your frets and strum bar in a box under the star meter, styled like the game's own HUD, so you can see every press on stream or in a recording. Keyboard players see the keys bound on this page light up; on drums the viewer hides itself. **Polling Rate** sets how often the game reads your guitar (Game Default, 250, 500 or 1000 Hz)
 
 ---
 
@@ -338,6 +336,9 @@ Check **Song Folder** in the STSuite menu, then **Scan Songs**. Songs without an
 
 **The highway looks the same in the menus**
 STSuite changes the highway once a song starts.
+
+**Online, a friend gets sent back to the menu when a custom song starts**
+Every player in the lobby needs STSuite 2.1.0 or newer: update with the **Update** row in the STSuite menu. Wait for the song list to update after someone joins before picking a song.
 
 **A feature stopped working after a Stage Tour update**
 STSuite turns off just the feature the update broke and tells you which on the main menu. Keep **Auto Update** on and the fix installs by itself; until then the rest of STSuite keeps working. If the game itself misbehaves, delete `BepInEx/plugins/STSuite/` and check for a new STSuite release.
