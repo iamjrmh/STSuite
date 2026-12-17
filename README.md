@@ -368,7 +368,7 @@ Steam version of Stage Tour, on Windows. For the native Linux version see [Linux
 2. It finds Stage Tour, installs BepInEx and STSuite, and can set up your Clone Hero songs folder.
 3. Launch the game. The first launch with BepInEx takes a few minutes while it sets itself up.
 
-STSuite keeps itself up to date after that (see [Updates](#-updates)). Run the installer again to repair or uninstall.
+STSuite keeps itself up to date after that (see [Updates](#-updates)). Run the installer again to repair or uninstall. A guitar, drum kit or gamepad works in it too: Green, Red and the strum bar.
 
 **Manual**
 
