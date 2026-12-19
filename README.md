@@ -7,7 +7,6 @@ An all-in-one mod for Stage Tour - your Clone Hero songs in Quickplay, Tour Mode
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20(experimental)-green)](https://github.com/iamjrmh/STSuite)
 [![Game](https://img.shields.io/badge/game-Stage%20Tour-E63B9E)](https://store.steampowered.com/app/4452700)
 [![Loader](https://img.shields.io/badge/loader-BepInEx%206%20IL2CPP-6C3BFF)](https://github.com/BepInEx/BepInEx)
-[![Downloads](https://img.shields.io/badge/source-closed-black)](https://github.com/iamjrmh/STSuite/releases/latest)
 </div>
 
 > [!NOTE]
