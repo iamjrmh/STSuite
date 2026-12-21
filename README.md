@@ -25,7 +25,7 @@ An all-in-one mod for Stage Tour - your own STSuite servers (or host one yoursel
 | **Tour Mode** | Custom songs in your tour picks, with real note counts on the song cards, and tours for drum kits |
 | **STSuite Servers** | Play online on STSuite's own servers instead of RedOctane's, with no account: leaderboards rank you against the real ones without ever sending your scores there |
 | **Host a Server** | Run a server from inside the game (or with `servers.zip`) and share a join code. No port forwarding |
-| **Campaign** | A career in the game's own song list: tiers of songs from easy to hard on their own stages, encores, and three boss battles |
+| **Campaign** | A career in the game's own song list: tiers of songs from easy to hard on their own stages, encores, and three boss battles against a boss on its own highway |
 | **Battle** | A new game mode for 2 to 4 players, local or online: finish Star Power phrases to earn attacks and knock the others out |
 | **Co-op Tour** | Play Tour Mode as a band of 2 to 4 players on one PC |
 | **Custom Song Leaderboards** | On STSuite servers every custom song has its own leaderboard, shared by everyone with the same chart |
@@ -55,7 +55,7 @@ An all-in-one mod for Stage Tour - your own STSuite servers (or host one yoursel
 
 ## 🎛️ STSuite Menu
 
-Press **Select** on your guitar in the menus, or **F1** anywhere (in a song too). The menu is built from Stage Tour's own panels, and while it's open nothing you press reaches the game behind it.
+Press **Select** on your guitar in the menus, or **F1** anywhere (in a song too). In a song Select stays Star Power and never opens the menu, with STSuite on or off. The menu is built from Stage Tour's own panels, and while it's open nothing you press reaches the game behind it.
 
 Settings are grouped into pages: **Highway**, **Camera**, **Notes**, **Audio**, **Customization**, **Controls**, **Custom Songs**, **Song Library**, **Online**, **Battle**, **Campaign**, **Band** and **Settings**. **Settings** holds the **STSuite** switch, **Pause When Unfocused**, **Discord Status**, **Auto Update**, the update button and the settings export and import.
 
@@ -206,12 +206,13 @@ These just work, no setup needed (each can be turned off in the config file):
 </p>
 
 - Each tier is played on its own stage. Beat its songs to open the **encore**, and beat the encore to open the next tier
-- Three **boss battles**: the boss plays the song against you in a battle (see Battle below), and you beat it to go on. Its health shows above the stars and time, in the game's own style
+- Three **boss battles**: a 1v1 Battle against the boss (see Battle below), and you beat it to go on. On guitar, bass and drums the boss gets its own highway and plays the song beside you, earns attacks from Star Power phrases and activates Star Power to fire them at you. Your attacks hit it for real: it misses more under Lefty Flip or Amp Overload, Broken String drops its notes. Knock it out, or finish the song with more health left. Its name and health show above the stars and time, in the game's own style. On controller and vocals the boss plays off-screen, with only its health shown
+- How well the boss plays depends on the difficulty: on **Expert** it nearly full combos (10 misses at most), on **Hard** it almost never does (25 at most), on **Medium** it never does (26 at least), and on **Easy** and **Beginner** it misses more still. Each boss after the first plays a little better
 - Locked songs are dimmed and say what opens them. Beaten songs show their stars, and the header shows your part, difficulty, songs, bosses and stars
 - A song counts when you play it to the end on the Campaign's part, at its difficulty or harder, at 100% speed or faster and without helping modifiers. Leaving a song before its end counts for nothing
 - Progress is kept for each part and difficulty. When a run is done, **New Rerun** starts another with your own custom songs
 - **Campaign Options** (Select or F1 in the Campaign's song list): part, difficulty, **Unlock All Tiers**, **Boss Difficulty**, **New Rerun** and **Start Over**
-- **Boss Difficulty**: each difficulty has its own defaults, and every number can be changed: how many notes the boss hits (and how much more later bosses hit), its health, notes per attack, attack chance, how long it waits before attacking and how fast it shakes your attacks off
+- **Boss Difficulty**: each difficulty has its own defaults, and every number can be changed: the boss's **Fewest Misses**, **Most Misses** and **Full Combo Chance**, how much better later bosses play, its health, how long it waits before attacking and how fast it shakes your attacks off. **Notes Hit**, **Notes per Attack** and **Attack Chance** are for the off-screen boss (controller, vocals)
 - The Campaign is for one player, offline. It has its own save and never touches your Tour or any leaderboard
 
 ---
