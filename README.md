@@ -2,6 +2,10 @@
   <img src="docs/logo.jpg" alt="STSuite" width="320">
   <h1>STSuite by JURMR</h1>
 
+[![Join the STSuite Discord](https://img.shields.io/badge/Join%20the%20STSuite%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/Zbs9NEJDCP)
+
+**Find people to play with, get help, share clips and help test new versions**
+
 An all-in-one mod for Stage Tour - your own STSuite servers (or host one yourself, no port forwarding), a Battle mode, local co-op Tour, your Clone Hero and Rock Band songs in Quickplay, Tour Mode and online lobbies, on guitar and drums, open notes like Clone Hero, Clone Hero note colors and highway images, a longer highway, a Clone Hero style camera, glowing HOPOs, favorites and setlists, per-player settings, Discord status, a full keybind remapper, automatic updates, and an in-game menu to set it all up with your guitar.
 
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20(experimental)-green)](https://github.com/iamjrmh/STSuite)
@@ -562,7 +566,7 @@ Everything is in the STSuite menu. The same settings live in `BepInEx/config/jur
 
 ## 🐛 Troubleshooting
 
-Still stuck? See [Reporting an Issue](#-reporting-an-issue).
+Still stuck? Ask on the [STSuite Discord](https://discord.gg/Zbs9NEJDCP), or see [Reporting an Issue](#-reporting-an-issue).
 
 **Nothing changed in game**
 BepInEx loads when the game starts. Close Stage Tour completely, launch it again, and check `BepInEx/LogOutput.log` for `STSuite ... loaded`.
