@@ -1,0 +1,20 @@
+Going back to an older Stage Tour version (Steam)
+=================================================
+
+For when a Stage Tour update breaks STSuite. You need to own Stage Tour on Steam.
+
+1. Press Win+R, paste this and press Enter:
+       steam://open/console
+2. In the Console tab that opens in Steam, paste the command of the version you want (list below) and press Enter.
+3. Wait. It downloads about 15 GB without a progress bar, and prints the folder it used when it is done.
+4. Close Stage Tour. Copy everything from that folder over your Stage Tour folder
+   (Steam > right-click Stage Tour > Manage > Browse local files).
+5. Steam > right-click Stage Tour > Properties > Updates > "Only update this game when I launch it".
+   Starting the game from Steam can still update it. Keep a copy of the folder.
+
+
+Versions that work with STSuite, newest first
+---------------------------------------------
+
+Steam build 27382270 (installed 2026-12-14), works with STSuite v4.2.0
+    download_depot 4452700 4452701 9156929437758410139
