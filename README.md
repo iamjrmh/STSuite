@@ -15,7 +15,7 @@ An all-in-one mod for Stage Tour - your own STSuite servers (or host one yoursel
 </div>
 
 > [!NOTE]
-> **STSuite is tested with an Xbox-style guitar, a game drum kit and a keyboard.** PlayStation, Riffmaster, CRKD and Santroller guitars and MIDI drum kits are supported through the game's own controller layouts, but haven't been tried on real hardware yet.
+> **STSuite is tested with an Xbox-style guitar, a game drum kit and a keyboard.** PlayStation, Riffmaster, CRKD and Santroller guitars and MIDI drum kits are supported through the game's own controller layouts, but haven't been tried on real hardware yet. The same goes for **Guitar Setup**, for Wii guitars on a USB adapter and other guitars the game doesn't see.
 
 ---
 
@@ -35,7 +35,7 @@ An all-in-one mod for Stage Tour - your own STSuite servers (or host one yoursel
 | **Custom Song Leaderboards** | On STSuite servers every custom song has its own leaderboard, shared by everyone with the same chart |
 | **Online** | Play custom songs online: the song list shows the ones every player in the lobby has, and everyone loads their own copy |
 | **Custom Drums** | Every custom song with a drum chart plays on drums: pro cymbals, 2x kick, accents and ghosts, fills and drum rolls |
-| **Open Notes** | Open chords and open notes in sustains played like Clone Hero, thicker open bars, and pink open strums vs. white open hammer-ons |
+| **Open Notes** | Open chords, open sustains with their own tail and open notes in sustains, all like Clone Hero, thicker open bars, and pink open strums vs. white open hammer-ons |
 | **Per-Player Settings** | Every local player gets their own highway image, length, opacity, note colors, camera and score popups (points won and lost in Judgements mode) |
 | **Everyone's Own Highway Online** | Like Clone Hero: in an online party, every player's highway shows on everyone's screen with that player's own highway image, note colors, highway length and camera |
 | **Note Colors** | Clone Hero and YARG color profiles for notes, frets, sustains and star power, a color editor with a live preview, and a one-click import from Clone Hero |
@@ -53,7 +53,8 @@ An all-in-one mod for Stage Tour - your own STSuite servers (or host one yoursel
 | **Highway Speed** | The same numbers as Clone Hero: 22 here moves like 22 there. Change it mid-song from the STSuite menu, or in the game's own player settings |
 | **Gameplay Extras** | Song speed from 50% to 200%, hidden venues, skip the intro movies, pause when the game loses focus, tilt star power per profile |
 | **Volume Sliders** | Menu music, previews, sound effects and every instrument |
-| **Discord Rich Presence** | Song, artist, album cover, your part and your lobby on your Discord profile |
+| **Discord Rich Presence** | Song, artist, album cover, your part and your lobby on your Discord profile, with a switch to turn it off |
+| **Guitar Setup** | Wii guitars on a USB adapter and other USB guitars the game doesn't see: press each button once and play |
 | **Miss Sounds** | Turn off the miss and overstrum sound effects, and keep the song playing when you miss |
 | **Auto Update** | New STSuite versions download in the background and install when you close the game |
 | **Export Logs** | One zip for bug reports, with your private info already taken out |
@@ -73,7 +74,7 @@ The menu has eight pages:
 - **Highway & Notes**: **Highway Speed**, **Highway**, **Camera**, **Notes** and **Colors**
 - **Audio**
 - **Controls**
-- **Settings**: the **STSuite** switch, **Language** (**Game Language** follows Stage Tour), **Pause When Unfocused**, **Auto Update**, the update button, **Background**, **Unlocks**, **Backup** (export and import your settings), **Doctor** and **Export Logs**
+- **Settings**: the **STSuite** switch, **Language** (**Game Language** follows Stage Tour), **Pause When Unfocused**, **Discord Status**, **Auto Update**, the update button, **Background**, **Unlocks**, **Backup** (export and import your settings), **Doctor** and **Export Logs**
 
 **Doctor** shows what is wrong: features that are off, song folders that are gone, every song a scan left out and why, and charts you have more than once, with a switch to show each chart only once.
 
@@ -155,7 +156,8 @@ Shortcuts in the song list, and a **Song Library** page in the STSuite menu for 
 
 | Hold | Key | Action |
 |--|--|--|
-| Orange | F2 | Star the song, or take the star off |
+| Orange + strum | | Jump to the next or previous group of the sort: the next artist, letter, year or folder. Hold the strum to keep going |
+| Yellow | F2 | Star the song, or take the star off |
 | Blue | F3 | Pick a random song from your search and filters |
 | Green | F4 | Start a setlist with the song (F4 also adds and removes songs) |
 
@@ -172,7 +174,7 @@ Shortcuts in the song list, and a **Song Library** page in the STSuite menu for 
 - **Show** switches the list between all songs, your **Favorites**, **Recently Played** and **Most Played**. A song counts as played when you finish it
 - **Song Source** shows only the game's songs or one folder of your library, and **Sort By** is what the song list opens with: title, artist, album, genre, year, length, source, folder or plays
 - **Setlist** in the STSuite menu reorders your setlist, saves it under a name and loads it again. Setlists are for offline play
-- The star and random shortcuts can be changed or turned off in the config file (`[Library]`)
+- The star and random shortcuts can be changed or turned off in the config file (`[Library]`: Yellow, Blue or Off)
 
 ---
 
@@ -371,6 +373,7 @@ Every guitar action has a **guitar button** and an optional **keyboard key**, so
 - Keyboard keys are judged at the moment you press them, with the same timing as your guitar
 - Keys STSuite handles do only what you bound them to: the game's own keyboard controls are taken off them
 - **Reset to Defaults** puts every binding back
+- **Guitar Setup** is for guitars the game doesn't see, like a Wii guitar on a USB adapter (Raphnet's, for example). Plug it in, press **F1** and open **Controls > Guitar Setup**, pick it with the keyboard and press each button when it asks: the frets, strum up and down, Star Power, Start and whammy. **Skip** what your guitar doesn't have. From then on it plays like any other guitar, no JoyToKey needed, and STSuite remembers it. **Forget** removes it
 - Works with Xbox-style guitars, PlayStation / Riffmaster / CRKD / Santroller guitars, PlasticBand drum kits and MIDI drum kits. A drum kit can drive the STSuite menu too, the same way it drives the game's menus
 - MIDI drum kits: a pad that sends two notes for one hit counts once (**MIDI Double Hit Filter** on the Drums page), choking a cymbal is never a hit, and the hi-hat pedal only plays the kick if you bind it
 - **Input Viewer** shows your frets and strum bar in a box under the star meter, styled like the game's own HUD, so you can see every press on stream or in a recording. With several players or in a Tour song it sits in the top left corner, under your goals. Keyboard players see the keys bound on this page light up. On drums it shows your kit instead, by itself: laid out like a real one, in your drum colors, and every hit lights up as hard as you struck it. With a double pedal each foot lights its own half of the kick. Controller players see their lanes light up, and players on different instruments on one PC each get theirs. **Polling Rate** sets how often the game reads your guitar (Game Default, 250, 500 or 1000 Hz)
@@ -413,7 +416,9 @@ Swings the highway camera up over the strikeline so the far end isn't squashed, 
 
 ## ✨ HOPO Highlight
 
-HOPOs are drawn brighter, so the game's glow makes them stand out from strum notes. **HOPO Brightness** sets how much.
+HOPOs are drawn brighter, so the game's glow makes them stand out from strum notes, during star power too. **HOPO Brightness** sets how much.
+
+**Star Power Color** picks the color of the notes, held notes, power meter, multiplier and fire while star power is active: orange (the game's own look), Clone Hero's light blue, green, red, purple, pink or white. Turn **Star Power Notes** off to keep the notes in their own colors and change only the rest.
 
 <details>
 <summary><h3 align="center">HOPO Highlight Preview</h3></summary>
@@ -430,8 +435,9 @@ HOPOs are drawn brighter, so the game's glow makes them stand out from strum not
   <img src="docs/opens.jpg" width="80%">
 </p>
 
-- **Open strums are pink, open hammer-ons and taps are white**, so you can tell them apart like fret HOPOs. Star power and missed open notes keep the game's own look, and drum kicks aren't touched
+- **Open strums are pink, open hammer-ons and taps are white**, so you can tell them apart like fret HOPOs. It stays that way during star power, and drum kicks aren't touched
 - **Open chords** (an open note with frets) are drawn as an open bar with the gems and played the Clone Hero way: hold the frets and strum
+- **Open sustains** have Clone Hero's tail: see-through with bright sides, brighter while you hold it, and it swells when you use the whammy
 - **Open Notes in Sustains**: strum open notes while holding a sustain, and play notes over open sustains, without breaking your streak
 - **Open Note Thickness** makes the open bar thicker or thinner
 
@@ -521,7 +527,9 @@ STSuite checks for a new version each time the game starts.
 
 ## 💬 Discord Rich Presence
 
-While you play, your Discord profile shows the song, artist, album cover, your part and difficulty, the time left and the mode you're in: **Quickplay**, **Practice**, **Tour**, **Karaoke**, **Campaign** or **Battle**. In a party it also says which kind and counts the players, like **Online Party: Battle (2 of 4)** or **Local Party: Tour (3 of 4)**. It's always on.
+While you play, your Discord profile shows the song, artist, album cover, your part and difficulty, the time left and the mode you're in: **Quickplay**, **Practice**, **Tour**, **Karaoke**, **Campaign** or **Battle**. In a party it also says which kind and counts the players, like **Online Party: Battle (2 of 4)** or **Local Party: Tour (3 of 4)**.
+
+Don't want to be seen playing? Turn off **Discord Status** under **Settings** in the STSuite menu. The status goes away at once, and Discord is told nothing until you turn it back on.
 
 - The album cover is looked up online by artist and song title. Your files are never uploaded
 - A **Download STSuite** button on your status links to the STSuite download
@@ -535,7 +543,7 @@ Steam version of Stage Tour, on Windows. For the native Linux version see [Linux
 **Installer (recommended)**
 
 1. Download `STSuite-<version>-Setup.exe` from the [**latest release**](https://github.com/iamjrmh/STSuite/releases/latest) and run it.
-2. It finds Stage Tour, installs BepInEx and STSuite, and can set up your Clone Hero songs folder.
+2. Pick **Steam** as your version (**Microsoft Store** and **Epic Games** are coming soon). It finds Stage Tour, installs BepInEx and STSuite, and can set up your Clone Hero songs folder.
 3. Launch the game. The first launch with BepInEx takes a few minutes while it sets itself up.
 
 STSuite keeps itself up to date after that (see [Updates](#-updates)). Run the installer again to repair or uninstall. A guitar, drum kit or gamepad works in it too: Green, Red and the strum bar.
@@ -569,6 +577,8 @@ Everything is in the STSuite menu. The same settings live in `BepInEx/config/jur
 | `Camera` | `Tilt` / `Zoom` / `Height` | `12` / `1` / `0` | Camera angle, zoom and screen position |
 | `Notes` | `Enabled` | `true` | HOPO Highlight on or off |
 | `Notes` | `HopoBrightness` | `1.8` | How much brighter HOPOs are. `1` = vanilla |
+| `Notes` | `StarPowerColor` | `Orange` | Color of active star power: `Orange` (the game's own), `LightBlue` (Clone Hero's), `Green`, `Red`, `Purple`, `Pink` or `White` |
+| `Notes` | `StarPowerNotes` | `true` | Notes change color during star power. `false` = they keep their own |
 | `Notes` | `Size` | `1` | Note size. `1` = vanilla |
 | `Notes` | `OpenThickness` | `2` | Open note thickness. `1` = vanilla |
 | `Highway` | `Image` | `Stage Tour` | Highway image file name from `BepInEx/config/STSuite/Highways`. `Stage Tour` = the game's own |
@@ -595,6 +605,7 @@ Everything is in the STSuite menu. The same settings live in `BepInEx/config/jur
 | `Library` | `Show` / `Source` / `SortBy` | all songs, by title | What the song list shows and its order |
 | `Library` | `Logos` | `true` | Game and charter logos in the song list |
 | `Player 2` to `Player 4` | | player 1's values | The other local players' highway, colors and notes |
+| `Discord` | `ShowStatus` | `true` | Your song and lobby on your Discord profile. `false` = Discord is told nothing |
 | `General` | `Enabled` | `true` | STSuite as a whole. `false` = only the STSuite menu runs (applies at the next game start) |
 | `General` | `CheckUpdates` | `true` | Look for a new STSuite when the game starts |
 | `General` | `AutoUpdate` | `true` | Download new versions in the background and install them when the game closes |
