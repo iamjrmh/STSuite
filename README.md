@@ -651,7 +651,7 @@ Found a bug? Open an [issue](https://github.com/iamjrmh/STSuite/issues) and atta
 
 1. Start Stage Tour. If the game crashed, start it again and do this right away: the game's log of the run that crashed is saved too
 2. Open the STSuite menu (**Select** on your guitar, or **F1**) and go to **Settings > Export Logs**
-3. Pick a folder (it starts on your desktop) and press **Save Here**
+3. Pick a folder in the window that opens (it starts on your desktop)
 4. Drag the `STSuiteLogs.zip` it makes into your issue
 5. Write what you did, what happened and what you expected, with the song, mode and instruments you played
 
