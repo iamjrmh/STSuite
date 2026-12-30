@@ -26,13 +26,14 @@ An all-in-one mod for Stage Tour - your own STSuite servers (or host one yoursel
 | **STSuite Menu** | Press **Select** or **F1** and change every setting with your guitar or keyboard, live, even mid-song |
 | **Custom Songs** | Your Clone Hero songs (`.sng` files and song folders) and Rock Band packages in Stage Tour's own song list, with covers, previews, lobby music, harmonies, a stage show and controller (Arcade) charts |
 | **Song Library** | Game and charter logos like Clone Hero, favorites, setlists, a random song button, sort and filter by song folder, Recently Played and Most Played |
-| **Tour Mode** | Custom songs in your tour picks, with real note counts on the song cards, and tours for drum kits |
+| **Tour Mode** | Custom songs in your tour picks, next to the game's own songs or instead of them, with real note counts on the song cards, and tours for drum kits |
 | **STSuite Servers** | Play online on STSuite's own servers instead of RedOctane's, with no account: leaderboards rank you against the real ones without ever sending your scores there |
 | **Host a Server** | Run a server from inside the game (or with `servers.zip`) and share a join code. No port forwarding |
 | **Campaign** | A career in the game's own song list: tiers of songs from easy to hard on their own stages, encores, and three boss battles against a boss on its own highway |
 | **Battle** | A new game mode for 2 to 4 players, local or online: finish Star Power phrases to earn attacks and knock the others out |
 | **Co-op Tour** | Play Tour Mode as a band of 2 to 4 players on one PC, on any mix of guitar, bass, drums, vocals and Controller |
 | **Custom Song Leaderboards** | On STSuite servers every custom song has its own leaderboard, shared by everyone with the same chart |
+| **Leaderboards** | Every song somebody has a score on, in the STSuite menu and on [the web](https://stsuite.userfy.top/): search a song to see its scores, or a player to see all of theirs and beat them |
 | **Online** | Play custom songs online: the song list shows the ones every player in the lobby has, and everyone loads their own copy |
 | **Custom Drums** | Every custom song with a drum chart plays on drums: pro cymbals, 2x kick, accents and ghosts, fills and drum rolls |
 | **Open Notes** | Open chords, open sustains with their own tail and open notes in sustains, all like Clone Hero, thicker open bars, and pink open strums vs. white open hammer-ons |
@@ -40,7 +41,8 @@ An all-in-one mod for Stage Tour - your own STSuite servers (or host one yoursel
 | **Everyone's Own Highway Online** | Like Clone Hero: in an online party, every player's highway shows on everyone's screen with that player's own highway image, note colors, highway length and camera |
 | **Note Colors** | Clone Hero and YARG color profiles for notes, frets, sustains and star power, a color editor with a live preview, and a one-click import from Clone Hero |
 | **Highway Images** | Clone Hero highway images on Stage Tour's highway, imported from Clone Hero in one click |
-| **Backgrounds** | Your own picture or video instead of the stage while you play |
+| **Backgrounds** | Your own picture or video instead of the stage while you play, and behind the song list |
+| **Band Models** | Put your own 3D characters (`.glb` or `.vrm`) on stage as the guitarist, bassist, drummer and singer |
 | **Unlock All** | Every character, guitar, bass and drum kit, without touching your save |
 | **Input Viewer** | Your frets and strum bar, your drum kit or your Controller lanes on screen, in a box that matches the game's own HUD |
 | **Languages** | The STSuite menu and its installer in English, Chinese, Hindi, Spanish, Arabic, French, Bengali, Portuguese, Indonesian, Urdu, Russian, Japanese and German |
@@ -74,7 +76,7 @@ The menu has eight pages:
 - **Highway & Notes**: **Highway Speed**, **Highway**, **Camera**, **Notes** and **Colors**
 - **Audio**
 - **Controls**
-- **Settings**: the **STSuite** switch, **Language** (**Game Language** follows Stage Tour), **Pause When Unfocused**, **Discord Status**, **Auto Update**, the update button, **Background**, **Unlocks**, **Backup** (export and import your settings), **Doctor** and **Export Logs**
+- **Settings**: the **STSuite** switch, **Language** (**Game Language** follows Stage Tour), **Pause When Unfocused**, **Discord Status**, **Auto Update**, the update button, **Background**, **Band Models**, **Unlocks**, **Backup** (export and import your settings), **Doctor** and **Export Logs**
 
 **Doctor** shows what is wrong: features that are off, song folders that are gone, every song a scan left out and why, and charts you have more than once, with a switch to show each chart only once.
 
@@ -171,6 +173,7 @@ Shortcuts in the song list, and a **Song Library** page in the STSuite menu for 
 | Hold Red | Remove all songs |
 
 - **Game and Charter Logos** show where each chart comes from, like in Clone Hero: Guitar Hero III, Rock Band 2, Rock Band DLC, or the charter's own icon, so different versions of a song are easy to tell apart. The logo is the `icon` in the song's `song.ini`, or else the charter's name. They are downloaded from Clone Hero's public icon list as you scroll and kept in `BepInEx/config/STSuite/Icons`, so nothing needs to be installed. Songs without one get a plain note, and the game's own songs get Stage Tour's icon. **Game and Charter Logos** on the Song Library page turns them off
+- **Charter Names** show who charted the selected song, under its album
 - **Show** switches the list between all songs, your **Favorites**, **Recently Played** and **Most Played**. A song counts as played when you finish it
 - **Song Source** shows only the game's songs or one folder of your library, and **Sort By** is what the song list opens with: title, artist, album, genre, year, length, source, folder or plays
 - **Setlist** in the STSuite menu reorders your setlist, saves it under a name and loads it again. Setlists are for offline play
@@ -187,6 +190,10 @@ Custom songs join the tour: they show up in your song picks next to the game's s
 </p>
 
 - **Custom Songs in Tour** in the STSuite menu switches them on or off. Off = only the game's own songs in your tour picks
+- **Game Songs in Tour** picks how many of the game's own songs come up next to your custom ones. Songs a gig already offers stay as they are
+  - **On** (the default): both, mixed
+  - **One per Gig**: one game song in every gig and custom songs for the rest, picked by the tour's usual difficulty
+  - **Off**: custom songs only. If you have too few for a gig, game songs fill the empty places
 - A song with no Groove part (no rhythm or bass chart) shows 0 Groove notes
 - **Drums in Tour Mode**: Stage Tour turns drum kits away from Tour Mode. With STSuite a drum kit gets its own tour, with its own save, songs that have a drum part (custom ones too) and no guitar-only goals
 - **Co-op Tour**: with 2 to 4 players joined on one PC, Tour Mode is played as a band. Everyone picks an instrument and difficulty with their own controller before the tour starts (player 1 plays the tour's own pick for each song), every player gets crowd goals that suit their instrument and goals anyone finishes count toward the rewards, the boss's modifiers hit every player, items work on every player's song while money, stats and item effects on the tour count once, the band plays on until everyone has failed out, each player's goals show by their own highway, clear of the notes (together in the top left corner when someone sings), and custom songs missing a part someone plays stay out of the picks. Controller players can lead or join with any custom song that has a guitar, drum or vocal part, since STSuite makes their chart. If a song already picked has no part for someone, they play another one for that song and get their own instrument back after it. Between songs another player can join the band (they pick an instrument and difficulty on a Join the Band page and get their own goals from the next song) and a player can drop out without ending the tour. The **Band** page in the STSuite menu turns Co-op Tour on or off, changes a player's part or takes them out of the band; player 1 can leave too, when the next player can play the tour's part
@@ -331,7 +338,8 @@ In an online lobby, the song list only shows the custom songs that **every** pla
 | **Host a Server** | Run a server from inside your game and play on it |
 
 - **No account needed.** STSuite signs you in on its own with a hidden ID, and your RedOctane account is never used on STSuite servers
-- **Leaderboards** show the real Stage Tour leaderboards and rank your scores against them, but your scores are never sent to the real boards
+- **A song's leaderboard** shows the real Stage Tour scores and ranks yours against them, but your scores are never sent to the real boards
+- **Leaderboards** on the Online page lists every song somebody has a score on, the game's songs and custom ones. Search a song to see its scores, or a player to see all of theirs. The same lists are on the web at [stsuite.userfy.top](https://stsuite.userfy.top/)
 - **Host a Server**: friends join with your join code. There's no port forwarding: STSuite opens the port through your router (UPnP), and when it can't, friends reach you through the STSuite relay. **List in the Server List** shows your server to everyone, and **Server Name** names it
 - **`servers.zip`** (in every release) runs a server on its own, without the game: unzip it and run `Start Server.bat` (Windows) or `start-server.sh` (Linux). It prints its join code
 - **Custom song leaderboards**: on an STSuite server every custom song has its own leaderboard, matched by chart, so everyone with the same chart shares it. An edited chart gets a new board. Battles, the Campaign and speeds outside 75-125% stay off the boards. Turn it off with **Custom Song Leaderboards** on the Online page
@@ -482,12 +490,28 @@ Clone Hero highway images on Stage Tour's highway, scrolling with the notes.
 
 Your own picture or video instead of the stage while you play.
 
-- Put pictures (`.png`, `.jpg`) in the `Image Background` folder and videos (`.mp4`, `.webm`, `.mov`, `.wmv`, `.avi`) in the `Video Background` folder. Both are in your Stage Tour folder, next to `StageTour.exe`; STSuite makes them when the game starts. **Open Image Folder** and **Open Video Folder** take you there
+- Put pictures (`.png`, `.jpg`) in the `Image Background` folder and videos (`.mp4`, `.webm`, `.mov`, `.wmv`, `.avi`) in the `Video Background` folder. Both are in your Stage Tour folder, next to the game's `.exe`; STSuite makes them when the game starts. **Open Image Folder** and **Open Video Folder** take you there
 - Pick one under **Settings > Background**, with a live preview beside the menu. `Stage Tour` = the game's own stage
+- **Song List** on the same page puts a picture or video behind the song list. It is darkened a little so the songs stay easy to read
 - Videos loop without sound and stop while the song is paused
 - They fill the screen without stretching: what doesn't fit is cut off at the edges
 - A video that stays black doesn't play on your PC: save it as an `.mp4` with H.264. The stage comes back by itself
 - Only you see it: in a party everybody has their own
+
+---
+
+## 🧍 Band Models
+
+Make your own band: your 3D characters take the places of the bandmates on stage and play like they do.
+
+1. Open **Settings > Band Models** in the STSuite menu and press **Open Model Folder**
+2. Put `.glb` or `.vrm` characters in that folder
+3. Pick one for the **Guitarist**, **Bassist**, **Drummer** and **Singer**. **(game character)** puts the game's own back
+
+- The model needs a skeleton. For one without, [mixamo.com](https://www.mixamo.com) adds it for free. Characters from Mixamo, VRoid, Unreal, Blender (Rigify), Character Creator and 3ds Max (Biped) work as they are
+- With finger bones the hands play along, without them they stay open
+- Export as glTF 2.0 in one `.glb` file, without mesh compression
+- Only you see your models
 
 ---
 
@@ -505,7 +529,7 @@ STSuite checks for a new version each time the game starts.
 - The **Update** row on the STSuite menu's Settings page installs it right away: the game closes, STSuite updates and the game starts again
 - A notice on the main menu tells you when a new version is out
 
-**Game updates:** every STSuite feature loads on its own. When Stage Tour updates, BepInEx rebuilds its view of the game and STSuite checks every hook against it before using it: a hook whose game code changed shape is never switched on, and one that fails while you play turns itself off and hands that moment back to the game instead of crashing it. Only the affected feature stops, the rest keeps working, and a notice on the main menu says which one. A fixed STSuite then arrives through Auto Update.
+**Game updates:** every STSuite feature loads on its own. When Stage Tour updates, BepInEx rebuilds its view of the game and STSuite checks every hook against it before using it: a hook whose game code changed shape is never switched on, and one that fails while you play turns itself off and hands that moment back to the game instead of crashing it. Only the affected feature stops, the rest keeps working, and a notice on the main menu says which one. When nothing broke but your STSuite is older than the game's new version, the main menu says once that they weren't tested together yet, and **Doctor** keeps showing it. A fixed STSuite then arrives through Auto Update.
 
 ---
 
@@ -538,20 +562,21 @@ Don't want to be seen playing? Turn off **Discord Status** under **Settings** in
 
 ## 📥 Installation
 
-Steam version of Stage Tour, on Windows. For the native Linux version see [Linux](#linux-experimental).
+Steam or Microsoft Store (Xbox app) version of Stage Tour, on Windows. For the native Linux version see [Linux](#linux-experimental).
 
 **Installer (recommended)**
 
 1. Download `STSuite-<version>-Setup.exe` from the [**latest release**](https://github.com/iamjrmh/STSuite/releases/latest) and run it.
-2. Pick **Steam** as your version (**Microsoft Store** and **Epic Games** are coming soon). It finds Stage Tour, installs BepInEx and STSuite, and can set up your Clone Hero songs folder.
+2. Pick your version, **Steam** or **Microsoft Store** (**Epic Games** is coming soon). It finds Stage Tour, installs BepInEx and STSuite, and can set up your Clone Hero songs folder.
 3. Launch the game. The first launch with BepInEx takes a few minutes while it sets itself up.
 
 STSuite keeps itself up to date after that (see [Updates](#-updates)). Run the installer again to repair or uninstall. A guitar, drum kit or gamepad works in it too: Green, Red and the strum bar.
 
 **Manual**
 
-1. **Install BepInEx 6 (IL2CPP, x64).** Download `BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.793+dbc82f0.zip` from the [BepInEx bleeding-edge builds](https://builds.bepinex.dev/projects/bepinex_be) page and extract it into your Stage Tour folder, the one with `StageTour.exe`.
+1. **Install BepInEx 6 (IL2CPP, x64).** Download `BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.793+dbc82f0.zip` from the [BepInEx bleeding-edge builds](https://builds.bepinex.dev/projects/bepinex_be) page and extract it into your Stage Tour folder, the one with `StageTour.exe` (Microsoft Store: `ProjectRebirth.exe`).
    - In Steam: right-click Stage Tour, then **Manage** > **Browse local files**
+   - In the Xbox app: open Stage Tour, then **...** > **Manage** > **Files** > **Browse**, and open the `Content` folder
 2. **Run the game once** and wait for the main menu, then quit.
 3. **Install STSuite.** Download `STSuite-v<version>.zip` from the [**latest release**](https://github.com/iamjrmh/STSuite/releases/latest) and extract it into the same Stage Tour folder.
 4. Launch the game and press **F1**.
@@ -568,7 +593,7 @@ For the **native Linux version** of Stage Tour. It hasn't been tested on the rea
 
 ## ⚙️ Configuration
 
-Everything is in the STSuite menu. The same settings live in `BepInEx/config/jurmr.stsuite.cfg`.
+Everything is in the STSuite menu. The same settings live in `BepInEx/config/jurmr.stsuite.cfg`. Only the address of the server you play on is kept apart, in `%LOCALAPPDATA%\STSuite\online.cfg`, so a shared config never gives it away.
 
 | Section | Key | Default | Description |
 |--|--|--|--|
@@ -590,9 +615,11 @@ Everything is in the STSuite menu. The same settings live in `BepInEx/config/jur
 | `Songs` | `Shown` | `All` | `All`, `BuiltIn` or `Custom` songs in the song list |
 | `Songs` | `CustomSongXp` | `true` | Custom songs earn XP |
 | `Songs` | `TourCustomSongs` | `true` | Custom songs in your tour picks |
+| `Songs` | `TourGameSongs` | `On` | The game's own songs in tour picks: `On`, `OnePerGig` or `Off` |
 | `Gameplay` | `MissSound` | `true` | Miss and overstrum sound effects |
 | `Gameplay` | `MuteOnMiss` | `true` | Mute your part of the song when you miss |
 | `Background` | `File` | `Stage Tour` | Your picture or video behind the highway, by file name. See [Backgrounds](#-backgrounds) |
+| `Background` | `SongList` | `Stage Tour` | Your picture or video behind the song list, by file name |
 | `Gameplay` | `FullSongSpeed` / `HiddenVenues` / `SkipIntroMovies` / `PauseOnFocusLoss` | `true` | See [Gameplay](#️-gameplay) |
 | `Gameplay` | `TourDrums` / `TourItemRarity` / `MaxCrowdGoalFix` | `true` | Tour Mode extras |
 | `Gameplay` | `ScorePopups` | `false` | Points gained and lost in Judgements mode |
@@ -604,6 +631,7 @@ Everything is in the STSuite menu. The same settings live in `BepInEx/config/jur
 | `Audio` | `MenuMusic` / `NowPlaying` | `Mixed` / `false` | Menu music and the Now Playing box |
 | `Library` | `Show` / `Source` / `SortBy` | all songs, by title | What the song list shows and its order |
 | `Library` | `Logos` | `true` | Game and charter logos in the song list |
+| `Library` | `CharterNames` | `true` | Who charted the selected song |
 | `Player 2` to `Player 4` | | player 1's values | The other local players' highway, colors and notes |
 | `Discord` | `ShowStatus` | `true` | Your song and lobby on your Discord profile. `false` = Discord is told nothing |
 | `General` | `Enabled` | `true` | STSuite as a whole. `false` = only the STSuite menu runs (applies at the next game start) |
@@ -621,6 +649,7 @@ Everything is in the STSuite menu. The same settings live in `BepInEx/config/jur
 - **Just for a while:** turn off **STSuite** on the STSuite menu's **Settings** page and restart the game
 - **STSuite only:** delete `BepInEx/plugins/STSuite/`
 - **Everything:** delete `BepInEx/`, `dotnet/`, `winhttp.dll`, `doorstop_config.ini`, `.doorstop_version` and `changelog.txt` from the game folder, or use Steam's **Verify integrity of game files**
+- **Your private files:** your STSuite profile's sign-in and your hosted server's accounts are in `%LOCALAPPDATA%\STSuite` (Linux: `~/.local/share/STSuite`), outside the game folder. Delete that folder too if you want them gone
 
 ---
 
