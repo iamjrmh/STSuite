@@ -25,6 +25,8 @@ An all-in-one mod for Stage Tour - your own STSuite servers (or host one yoursel
 |--|--|
 | **STSuite Menu** | Press **Select** or **F1** and change every setting with your guitar or keyboard, live, even mid-song |
 | **Custom Songs** | Your Clone Hero songs (`.sng` files and song folders) and Rock Band packages in Stage Tour's own song list, with covers, previews, lobby music, harmonies, a stage show and controller (Arcade) charts |
+| **Keys on Guitar** | Songs with a 5-lane keys chart let you play it on your guitar, like in Rock Band 3 |
+| **Fortnite Festival Songs** | Songs converted with [PanFestival](https://github.com/panhead2016/PanFestival) play on guitar, bass, keys, drums, vocals and controller, with the Festival logo in the song list |
 | **Song Library** | Game and charter logos like Clone Hero, favorites, setlists, a random song button, sort and filter by song folder, Recently Played and Most Played |
 | **Tour Mode** | Custom songs in your tour picks, next to the game's own songs or instead of them, with real note counts on the song cards, and tours for drum kits |
 | **STSuite Servers** | Play online on STSuite's own servers instead of RedOctane's, with no account: leaderboards rank you against the real ones without ever sending your scores there |
@@ -39,15 +41,18 @@ An all-in-one mod for Stage Tour - your own STSuite servers (or host one yoursel
 | **Open Notes** | Open chords, open sustains with their own tail and open notes in sustains, all like Clone Hero, thicker open bars, and pink open strums vs. white open hammer-ons |
 | **Per-Player Settings** | Every local player gets their own highway image, length, opacity, note colors, camera and score popups (points won and lost in Judgements mode) |
 | **Everyone's Own Highway Online** | Like Clone Hero: in an online party, every player's highway shows on everyone's screen with that player's own highway image, note colors, highway length and camera |
+| **Your Highway in the Middle** | In a full online band your own highway is in the center of the screen and bigger than your bandmates' |
 | **Note Colors** | Clone Hero and YARG color profiles for notes, frets, sustains and star power, a color editor with a live preview, and a one-click import from Clone Hero |
 | **Highway Images** | Clone Hero highway images on Stage Tour's highway, imported from Clone Hero in one click |
 | **Backgrounds** | Your own picture or video instead of the stage while you play, and behind the song list |
 | **Band Models** | Put your own 3D characters (`.glb` or `.vrm`) on stage as the guitarist, bassist, drummer and singer |
 | **Unlock All** | Every character, guitar, bass and drum kit, without touching your save |
+| **Solo Meter** | See when a solo starts and ends and how much of it you hit, like in Clone Hero |
+| **Live Leaderboard** | The song's top 5 on screen while you play, with you climbing it |
 | **Input Viewer** | Your frets and strum bar, your drum kit or your Controller lanes on screen, in a box that matches the game's own HUD |
 | **Languages** | The STSuite menu and its installer in English, Chinese, Hindi, Spanish, Arabic, French, Bengali, Portuguese, Indonesian, Urdu, Russian, Japanese and German |
 | **Search** | Press **Tab** in the song list, or **Blue** like in Clone Hero, to search songs, artists, genres, albums, charters and years |
-| **Keybind Remapper** | Rebind every guitar button and drum, and add a keyboard key to any of them |
+| **Keybind Remapper** | Rebind every guitar button, drum and Controller lane, and add a keyboard key to any of them |
 | **Highway Length** | See much further down the note highway, so you have time to react |
 | **Camera** | A flatter, Clone Hero style view where the highway fills the screen, with Tilt, Zoom and Height, for each player |
 | **HOPO Highlight** | HOPOs glow brighter than strum notes, so you can tell them apart at a glance |
@@ -73,7 +78,7 @@ The menu has eight pages:
 - **Songs**: **Get Songs**, **Song Library**, **Setlist**, **Song Folders** and **Custom Songs**
 - **Game Modes**: **Campaign**, **Weekly Song**, **Battle**, **Band** and **Online Tour**
 - **Online**: servers, join codes, hosting and leaderboards
-- **Highway & Notes**: **Highway Speed**, **Highway**, **Camera**, **Notes** and **Colors**
+- **Highway & Notes**: **Highway Speed**, **Highway**, **Camera**, **Notes**, **Colors** and **Song Screen**
 - **Audio**
 - **Controls**
 - **Settings**: the **STSuite** switch, **Language** (**Game Language** follows Stage Tour), **Pause When Unfocused**, **Discord Status**, **Auto Update**, the update button, **Background**, **Band Models**, **Unlocks**, **Backup** (export and import your settings), **Doctor** and **Export Logs**
@@ -103,6 +108,8 @@ Every change applies instantly and is saved. **Reset to Defaults** on each page 
 
 **Get Songs** in the STSuite menu searches [Chorus Encore](https://www.enchor.us), the library Clone Hero players use, and downloads songs right in the game. They show up in your song list without a scan. Pressing down (or the blue fret) in the song list's search bar takes what you typed there. **Save To** on the **Custom Songs** page picks the folder; it starts as your first song folder.
 
+**Want Fortnite Festival songs?** [PanFestival](https://github.com/panhead2016/PanFestival) by panhead2016 turns Fortnite Festival's Jam Tracks into song folders STSuite reads. Download it from its [releases page](https://github.com/panhead2016/PanFestival/releases/latest), set its library to one of your song folders, convert, then use **Scan Songs**. **Pro** songs have the guitar, bass, drums and vocals charts, and **Tap** songs have the pad charts for the Controller modes. Tap songs say which part they are, like **(Tap Bass)**.
+
 Point STSuite at your Clone Hero song folders, as many as you like, and the songs show up in Quickplay next to the game's own songs, with their album art, real BPM and guitar intensity. Song previews play in the song list and custom songs join the lobby music.
 
 <p align="center">
@@ -115,6 +122,7 @@ Point STSuite at your Clone Hero song folders, as many as you like, and the song
 
 - **Song Folders** in the STSuite menu adds and removes folders: **Add Folders** opens a normal Windows folder window where you can pick several at once, and one scan covers them all. The installer can set up the first one for you
 - Reads `.sng` files and song folders (`notes.chart` or `notes.mid`, with `.opus`, `.ogg`, `.mp3`, `.wav` or `.flac` audio), and Encore songs (folders with an `info.json`)
+- **Keys on guitar**: a song with a 5-lane keys chart (`PART KEYS`) has **Keys** next to Lead and Groove when you pick your instrument with a guitar. Missing a note mutes the keys, not the guitar. In an online party everyone sees the chart you play. Keys scores don't go on the leaderboards and don't replace your Lead scores, because both charts would share one place. A song with only keys plays them as Lead
 - **Vocals**: custom songs with a vocal part (`PART VOCALS` in `notes.mid`) can be sung, with lyrics, pitches, slides, spoken notes and star power. Libraries scanned with an older STSuite need one **Scan Songs** to show which songs have vocals. Pick Vocals on a song that has none and you play another part of it instead
 - **Harmonies**: when everyone sings and there are two or more of you, on a custom song with harmony parts (`HARM1`, `HARM2`, `HARM3` in `notes.mid`, `.sng` files and Rock Band packages), each sings their own line, with its own notes, lyrics, phrases and score. Every line gets its own vocal track, the game's own, stacked above the first. Next to a guitar, drums or any other instrument there is room for one vocal track, so everyone sings the lead then. Stage Tour has no part picker for vocals, so lines follow player order: player 1 sings HARM1, the next singer HARM2, then HARM3; a fourth singer (or a third on a two-line song) doubles HARM1. In an online party every PC orders the singers the same way, so each singer has the same line everywhere. One singer sings the lead vocals (HARM1 when a song has only harmonies), and so does everyone in Karaoke, which shows lyrics only. `.chart` files have no vocal notes, so their songs have no harmonies. Turn it off with **Harmonies** in **Custom Songs**
 - **Pad charts** play in the Controller modes (called Arcade in the game before STSuite), lift notes included: let go of the lane to hit them. Every other custom song gets Controller 4-lane and 5-lane charts too, made from its guitar part (or its drums, or its vocal melody), in Quickplay, Tour Mode and Co-op Tour
@@ -222,6 +230,10 @@ These just work, no setup needed (each can be turned off in the config file):
 - **Tour Mode**: item rarity on every item, and the "max crowd meter" goal completes when the meter is full
 - **Practice**: custom songs show their section names like Clone Hero does
 
+**Solo Meter** (**Highway & Notes > Song Screen**) comes up over your highway when a solo starts, counts the notes you hit, and shows your percentage when it ends. It gives no points. Every player on your PC gets their own.
+
+**Live Leaderboard** (same page, off until you turn it on) shows the song's five best scores while you play, and your name climbs past them with your score. It uses the leaderboard your run goes on, for the game's songs and custom ones.
+
 **Score Popups** (Highway page, per player): in Judgements mode, the points each note wins or loses pop up beside the highway in the game's own message tag.
 
 <p align="center">
@@ -309,6 +321,8 @@ In an online lobby, the song list only shows the custom songs that **every** pla
 
 **Everyone's own highway**: like Clone Hero, every STSuite player's highway looks the way that player set it up, on everyone's screen: their highway image, highway length and opacity, note colors, lift note style and camera. STSuite sends your look to the party when you join and again whenever you change it (a big highway image is sent shrunk, at 512 pixels wide). A player without STSuite is shown with your player 1's settings.
 
+**Your highway in the middle**: with bandmates in the song, your own highway is in the center of your screen and bigger, and theirs are smaller on both sides. Set how big with **My Highway Size Online**, or turn it off with **Center My Highway Online**, both under **Highway & Notes > Highway**. Battles keep the game's layout.
+
 **Online Tour**: in a private party, the host can start Tour Mode and the party plays it together. The host picks the stops and the boss is the same for everyone. The song picks only offer songs every player can play on their instrument: a guitarist and a drummer get songs with both parts.
 
 - **Everyone gets their own tour next to the host's**: your own goals, your own store and items, your own money and rewards. What you buy works on your highway only. Your own saved tour is never touched
@@ -371,7 +385,7 @@ Artist and Genre filters with hundreds of entries open as a scrolling list you c
 
 ## 🎮 Controls
 
-Every guitar action has a **guitar button** and an optional **keyboard key**, so a broken button never leaves you stuck. **Enter** works as Start out of the box, for guitars with a broken or missing Start button. The **Drums** page does the same for every pad, cymbal and the kick: hit a drum to bind it.
+Every guitar action has a **guitar button** and an optional **keyboard key**, so a broken button never leaves you stuck. **Enter** works as Start out of the box, for guitars with a broken or missing Start button. The **Drums** page does the same for every pad, cymbal and the kick: hit a drum to bind it. The **Controller** page picks the button of each of the 5 lanes, and **4 Lanes** on it has the 4-lane charts' own.
 
 <p align="center">
   <img src="docs/controls.jpg" width="70%">
@@ -382,7 +396,7 @@ Every guitar action has a **guitar button** and an optional **keyboard key**, so
 - Keys STSuite handles do only what you bound them to: the game's own keyboard controls are taken off them
 - **Reset to Defaults** puts every binding back
 - **Guitar Setup** is for guitars the game doesn't see, like a Wii guitar on a USB adapter (Raphnet's, for example). Plug it in, press **F1** and open **Controls > Guitar Setup**, pick it with the keyboard and press each button when it asks: the frets, strum up and down, Star Power, Start and whammy. **Skip** what your guitar doesn't have. From then on it plays like any other guitar, no JoyToKey needed, and STSuite remembers it. **Forget** removes it
-- Works with Xbox-style guitars, PlayStation / Riffmaster / CRKD / Santroller guitars, PlasticBand drum kits and MIDI drum kits. A drum kit can drive the STSuite menu too, the same way it drives the game's menus
+- Works with Xbox-style guitars, PlayStation / Riffmaster / CRKD / Santroller guitars, PlasticBand drum kits and MIDI drum kits. A drum kit or a controller (Xbox, PlayStation or Switch) can drive the STSuite menu too, the same way it drives the game's menus
 - MIDI drum kits: a pad that sends two notes for one hit counts once (**MIDI Double Hit Filter** on the Drums page), choking a cymbal is never a hit, and the hi-hat pedal only plays the kick if you bind it
 - **Input Viewer** shows your frets and strum bar in a box under the star meter, styled like the game's own HUD, so you can see every press on stream or in a recording. With several players or in a Tour song it sits in the top left corner, under your goals. Keyboard players see the keys bound on this page light up. On drums it shows your kit instead, by itself: laid out like a real one, in your drum colors, and every hit lights up as hard as you struck it. With a double pedal each foot lights its own half of the kick. Controller players see their lanes light up, and players on different instruments on one PC each get theirs. **Polling Rate** sets how often the game reads your guitar (Game Default, 250, 500 or 1000 Hz)
 
@@ -623,6 +637,8 @@ Everything is in the STSuite menu. The same settings live in `BepInEx/config/jur
 | `Gameplay` | `FullSongSpeed` / `HiddenVenues` / `SkipIntroMovies` / `PauseOnFocusLoss` | `true` | See [Gameplay](#️-gameplay) |
 | `Gameplay` | `TourDrums` / `TourItemRarity` / `MaxCrowdGoalFix` | `true` | Tour Mode extras |
 | `Gameplay` | `ScorePopups` | `false` | Points gained and lost in Judgements mode |
+| `Song Screen` | `SoloMeter` | `true` | How much of a solo you hit, while you play it and when it ends |
+| `Song Screen` | `LiveLeaderboard` | `false` | The song's top 5 on screen while you play |
 | `Highway` | `Opacity` | `1` | How solid the highway is. `1` = vanilla |
 | `Notes` | `OpenSustains` | `true` | Open notes and sustains together, like Clone Hero |
 | `Notes` | `LiftNotes` | `true` | Lift notes in Pad charts |
@@ -640,6 +656,7 @@ Everything is in the STSuite menu. The same settings live in `BepInEx/config/jur
 | `Controls` | `MenuKey` | `112` | Key that opens the menu ([virtual-key code](https://learn.microsoft.com/windows/win32/inputdev/virtual-key-codes), F1) |
 | `Remap.<Action>` | `GuitarButton` / `Key` | empty | A guitar action's button and keyboard key. Empty = the game's default |
 | `Drums.<Action>` | `Drum` / `Key` | empty | A drum action's drum and keyboard key. Empty = the game's default |
+| `Controller5.<Lane>` / `Controller4.<Lane>` | `Button` / `Key` | empty | A Controller lane's button and keyboard key, for 5 and 4 lanes. Empty = the game's default |
 
 ---
 
@@ -709,6 +726,7 @@ STSuite is an unofficial fan mod. It is not affiliated with or endorsed by RedOc
 
 - [Stage Tour](https://store.steampowered.com/app/4452700) - The rhythm game STSuite is made for
 - [BepInEx](https://github.com/BepInEx/BepInEx) - The mod loader STSuite runs on
+- [PanFestival](https://github.com/panhead2016/PanFestival) - Turns Fortnite Festival songs into song folders for STSuite, by panhead2016
 - [CHSuite](https://github.com/iamjrmh/CHSuite) - The all-in-one toolkit for Clone Hero
 
 ---
